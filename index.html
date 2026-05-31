@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cinematic portfolio website for Sreedev, a freelance web developer crafting premium, futuristic, and high-performance digital experiences.">
+  <title>Sreedev | Futuristic Web Architect & Freelance Developer</title>
+  
+  <!-- FontAwesome Icons for modern symbols -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Anti-Gravity Floating 3D Shapes -->
+  <div class="floating-shapes">
+    <!-- Shape 1: Octahedron -->
+    <svg class="shape shape-1" width="120" height="120" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 5L90 45L50 85L10 45L50 5Z" stroke="url(#cyan-purple-grad)" stroke-width="1" stroke-dasharray="2 2" />
+      <path d="M50 5V85" stroke="url(#cyan-purple-grad)" stroke-width="1.2" />
+      <path d="M10 45H90" stroke="url(#cyan-purple-grad)" stroke-width="1.2" />
+      <path d="M50 45L90 45L50 85L50 45Z" fill="url(#cyan-glow)" opacity="0.08" />
+      <defs>
+        <linearGradient id="cyan-purple-grad" x1="0" y1="0" x2="100" y2="100">
+          <stop offset="0%" stop-color="#00f2fe" />
+          <stop offset="100%" stop-color="#b927fc" />
+        </linearGradient>
+        <radialGradient id="cyan-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#00f2fe" stop-opacity="1" />
+          <stop offset="100%" stop-color="#b927fc" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+    </svg>
+    
+    <!-- Shape 2: Torus -->
+    <svg class="shape shape-2" width="160" height="160" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="50" cy="50" rx="42" ry="16" stroke="url(#purple-cyan-grad)" stroke-width="1" />
+      <ellipse cx="50" cy="50" rx="30" ry="11" stroke="url(#purple-cyan-grad)" stroke-width="1" stroke-dasharray="3 3" />
+      <ellipse cx="50" cy="50" rx="16" ry="42" stroke="url(#purple-cyan-grad)" stroke-width="1" />
+      <ellipse cx="50" cy="50" rx="11" ry="30" stroke="url(#purple-cyan-grad)" stroke-width="1" stroke-dasharray="3 3" />
+      <defs>
+        <linearGradient id="purple-cyan-grad" x1="0" y1="100" x2="100" y2="0">
+          <stop offset="0%" stop-color="#b927fc" />
+          <stop offset="100%" stop-color="#00f2fe" />
+        </linearGradient>
+      </defs>
+    </svg>
+    
+    <!-- Shape 3: Sphere Mesh -->
+    <svg class="shape shape-3" width="200" height="200" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1" />
+      <path d="M4 50C4 24.598 24.598 4 50 4C75.402 4 96 24.598 96 50" stroke="url(#cyan-purple-grad)" stroke-width="1.2" stroke-dasharray="3 3" />
+      <path d="M50 4C61 21 61 79 50 96" stroke="url(#cyan-purple-grad)" stroke-width="1" />
+      <path d="M50 4C39 21 39 79 50 96" stroke="url(#cyan-purple-grad)" stroke-width="1" />
+      <path d="M4 50H96" stroke="url(#cyan-purple-grad)" stroke-width="1" />
+    </svg>
+  </div>
+
+  <!-- FLOATING HEADER & NAVIGATION -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span></span>SREEDEV
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      
+      <div class="nav-btn-wrapper">
+        <a href="mailto:sreedevdev430@gmail.com" class="btn btn-secondary nav-btn">Get in Touch</a>
+      </div>
+      
+      <!-- Responsive Burger Menu -->
+      <div class="burger" id="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN HOMEPAGE CONTENT -->
+  <main>
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-info reveal">
+          <div class="hero-tag">
+            <span></span>Digital Space Explorer
+          </div>
+          <h1>Building Modern Websites That <span class="gradient-text">Stand Out</span></h1>
+          <p>Hi, I'm Sreedev. A freelance web developer creating immersive, cinematic, and high-performance frontend architectures that capture user attention instantly.</p>
+          <div class="hero-actions">
+            <a href="mailto:sreedevdev430@gmail.com" class="btn btn-primary">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual reveal">
+          <!-- Glassmorphic Mockup Panel with floating effect -->
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="tech-indicator">Web Terminal</div>
+            </div>
+            
+            <div class="hero-card-body">
+              <p class="code-line">const architect = <span>"Sreedev"</span>;</p>
+              <p class="code-line">let skills = [<span>"HTML"</span>, <span>"CSS"</span>, <span>"GLSL"</span>, <span>"JS"</span>];</p>
+              <p class="code-line">function deploy() {</p>
+              <p class="code-line">&nbsp;&nbsp;return <span>"Future-Proof Experience"</span>;</p>
+              <p class="code-line">}</p>
+              
+              <div class="hero-graphic">
+                <div class="circle-glow"></div>
+                <div class="circle-inner"></div>
+              </div>
+            </div>
+            
+            <div class="hero-card-header">
+              <div class="status">
+                <span></span> Available for Projects
+              </div>
+              <div class="val">Uptime: 99.9%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="section-container">
+        <div class="section-subtitle">Introduction</div>
+        <h2 class="section-title gradient-text-alt">Architecting Digital Gravity</h2>
+        
+        <div class="intro-content">
+          <div class="intro-text reveal">
+            <p>I build web systems that break standard bounds. Combining high-fidelity <strong>creative design</strong> with solid <strong>performance engineering</strong>, I ensure your visitors are wowed from the millisecond your page loads.</p>
+            <p>Whether you need a sleek landing page, a high-converting portfolio, or an immersive product hub, I code custom solutions that avoid generic templates. Zero bloat, maximal impact.</p>
+            <a href="#services" class="btn btn-secondary">See My Process</a>
+          </div>
+          
+          <div class="intro-stats reveal">
+            <div class="glass-card glow-border-cyan stat-box">
+              <div class="stat-num">5+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="glass-card glow-border-purple stat-box">
+              <div class="stat-num">50+</div>
+              <div class="stat-label">Global Clients</div>
+            </div>
+            <div class="glass-card glow-border-purple stat-box">
+              <div class="stat-num">99%</div>
+              <div class="stat-label">Client Trust</div>
+            </div>
+            <div class="glass-card glow-border-cyan stat-box">
+              <div class="stat-num">24h</div>
+              <div class="stat-label">Average Response</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section" id="services">
+      <div class="section-container">
+        <div class="section-subtitle">Services</div>
+        <h2 class="section-title gradient-text-alt">Futuristic Digital Services</h2>
+        
+        <div class="services-grid">
+          <!-- Card 1: Frontend -->
+          <div class="glass-card glow-border-cyan service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div>
+              <h3>Frontend Engineering</h3>
+              <p>Responsive, hyper-fast frontend applications built with vanilla structures or modern engines. Optimized for Google Core Web Vitals and SEO.</p>
+            </div>
+            <a href="mailto:sreedevdev430@gmail.com" class="service-link">Launch Project <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+          
+          <!-- Card 2: Interactive UX -->
+          <div class="glass-card glow-border-purple service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <div>
+              <h3>Cinematic Design</h3>
+              <p>Fluid micro-interactions, rich gradient themes, complex CSS shapes, glassmorphism, and anti-gravity motion layouts that elevate your brand.</p>
+            </div>
+            <a href="mailto:sreedevdev430@gmail.com" class="service-link">Launch Project <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+          
+          <!-- Card 3: Performance & SEO -->
+          <div class="glass-card glow-border-cyan service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <div>
+              <h3>Speed Optimization</h3>
+              <p>Eliminate code bloat, optimize asset weights, and configure robust rendering structures to secure immediate load times on mobile devices.</p>
+            </div>
+            <a href="mailto:sreedevdev430@gmail.com" class="service-link">Launch Project <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SHOWCASE SECTION -->
+    <section class="section" id="projects">
+      <div class="section-container">
+        <div class="portfolio-header">
+          <div>
+            <div class="section-subtitle">Showcase</div>
+          </div>
+          
+          <!-- Filter Tabs -->
+          <ul class="filter-tabs">
+            <li class="filter-tab active" data-filter="all">All</li>
+            <li class="filter-tab" data-filter="creative">Creative</li>
+            <li class="filter-tab" data-filter="saas">SaaS</li>
+            <li class="filter-tab" data-filter="web3">Web3</li>
+          </ul>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1: Aether Portal (Web3) -->
+          <div class="glass-card glow-border-purple project-card reveal" data-category="web3">
+            <div class="project-image-wrapper">
+              <img src="project_aether.png" alt="Aether Portal Design mockup">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-circle-btn"><i class="fa-solid fa-link"></i></a>
+                  <a href="#" class="project-circle-btn"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span>Web3</span>
+                  <span>Spline 3D</span>
+                  <span>GSAP</span>
+                </div>
+                <h3>Aether Space Portal</h3>
+                <p>An interactive, anti-gravity landing page for a decentralized asset pool, featuring dynamic webGL particle fields and space telemetry.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 2: Neuma SaaS (SaaS) -->
+          <div class="glass-card glow-border-cyan project-card reveal" data-category="saas">
+            <div class="project-image-wrapper">
+              <img src="project_neuma.png" alt="Neuma SaaS mockup">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-circle-btn"><i class="fa-solid fa-link"></i></a>
+                  <a href="#" class="project-circle-btn"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span>SaaS</span>
+                  <span>Tailwind</span>
+                  <span>Fast API</span>
+                </div>
+                <h3>Neuma Core Dashboard</h3>
+                <p>High-fidelity client management dashboard focusing on real-time rendering of complex telemetry data and customizable layout widgets.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 3: Vortex Commerce (Creative) -->
+          <div class="glass-card glow-border-purple project-card reveal" data-category="creative">
+            <div class="project-image-wrapper">
+              <img src="project_vortex.png" alt="Vortex Commerce mockup">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-circle-btn"><i class="fa-solid fa-link"></i></a>
+                  <a href="#" class="project-circle-btn"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div>
+                <div class="project-tags">
+                  <span>Creative</span>
+                  <span>WebGL</span>
+                  <span>E-Commerce</span>
+                </div>
+                <h3>Vortex Digital Store</h3>
+                <p>A fluid glassmorphic storefront featuring animated transitions, dynamic product customization shaders, and sound-micro-interactions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="section" id="testimonials">
+      <div class="section-container">
+        <div class="section-subtitle">Endorsements</div>
+        <h2 class="section-title gradient-text-alt">Words From The Orbit</h2>
+      </div>
+      
+      <!-- Auto-scrolling Dual-Track Marquee -->
+      <div class="testimonials-marquee-container">
+        <!-- Track 1: Scrolling Left -->
+        <div class="marquee-track track-forward">
+          <!-- Quote 1 -->
+          <div class="glass-card glow-border-cyan testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Sreedev delivered a website that immediately generated leads. His understanding of design and animation makes him stand out from standard developers."</p>
+            <div class="client-info">
+              <div class="client-avatar">AW</div>
+              <div class="client-details">
+                <h4>Alex Walker</h4>
+                <span>CTO, Aether Corp</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Quote 2 -->
+          <div class="glass-card glow-border-purple testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"The visual depth and premium glassmorphic effects on our portal have wowed everyone. Extremely professional dev and incredible communicator."</p>
+            <div class="client-info">
+              <div class="client-avatar">SL</div>
+              <div class="client-details">
+                <h4>Sarah Lin</h4>
+                <span>Co-Founder, Neuma Labs</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Quote 3 -->
+          <div class="glass-card glow-border-cyan testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Sreedev makes websites feel alive. The micro-animations and loading speeds are exceptional. I cannot recommend him enough."</p>
+            <div class="client-info">
+              <div class="client-avatar">MH</div>
+              <div class="client-details">
+                <h4>Marcus Vance</h4>
+                <span>Founder, Vortex Digital</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Repeat duplicates for seamless infinite scrolling loop -->
+          <div class="glass-card glow-border-cyan testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Sreedev delivered a website that immediately generated leads. His understanding of design and animation makes him stand out from standard developers."</p>
+            <div class="client-info">
+              <div class="client-avatar">AW</div>
+              <div class="client-details">
+                <h4>Alex Walker</h4>
+                <span>CTO, Aether Corp</span>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card glow-border-purple testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"The visual depth and premium glassmorphic effects on our portal have wowed everyone. Extremely professional dev and incredible communicator."</p>
+            <div class="client-info">
+              <div class="client-avatar">SL</div>
+              <div class="client-details">
+                <h4>Sarah Lin</h4>
+                <span>Co-Founder, Neuma Labs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Track 2: Scrolling Right -->
+        <div class="marquee-track track-reverse">
+          <!-- Quote 4 -->
+          <div class="glass-card glow-border-purple testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"His anti-gravity concept completely changed how we present our Web3 projects. Stellar delivery on timeline and quality!"</p>
+            <div class="client-info">
+              <div class="client-avatar">DK</div>
+              <div class="client-details">
+                <h4>David Kross</h4>
+                <span>Product Lead, Etheric Studio</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Quote 5 -->
+          <div class="glass-card glow-border-cyan testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Clean coding standards, quick delivery, and animations that rival Apple's landing pages. Sreedev is a true web architect."</p>
+            <div class="client-info">
+              <div class="client-avatar">EH</div>
+              <div class="client-details">
+                <h4>Elena Hayes</h4>
+                <span>Marketing Director, Peak Global</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Quote 6 -->
+          <div class="glass-card glow-border-purple testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Working with Sreedev was seamless. He brings creative genius to technical development. A rare combination in today's market."</p>
+            <div class="client-info">
+              <div class="client-avatar">RS</div>
+              <div class="client-details">
+                <h4>Ryan Stone</h4>
+                <span>Founder, Gravity Fintech</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Repeat duplicates for seamless infinite scrolling loop -->
+          <div class="glass-card glow-border-purple testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"His anti-gravity concept completely changed how we present our Web3 projects. Stellar delivery on timeline and quality!"</p>
+            <div class="client-info">
+              <div class="client-avatar">DK</div>
+              <div class="client-details">
+                <h4>David Kross</h4>
+                <span>Product Lead, Etheric Studio</span>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card glow-border-cyan testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"Clean coding standards, quick delivery, and animations that rival Apple's landing pages. Sreedev is a true web architect."</p>
+            <div class="client-info">
+              <div class="client-avatar">EH</div>
+              <div class="client-details">
+                <h4>Elena Hayes</h4>
+                <span>Marketing Director, Peak Global</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo"><span></span>SREEDEV</a>
+          <p>Designing modern architectures with anti-gravity digital visual dynamics.</p>
+        </div>
+        
+        <div class="social-links">
+          <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fa-brands fa-dribbble"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sreedev. All Rights Reserved. Built with Cinematic Anti-Gravity Principles.</p>
+        <ul class="footer-bottom-links">
+          <li><a href="#home">Back to Top</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Futuristic Glassmorphic Email Modal -->
+  <div id="contact-modal" class="modal-overlay">
+    <div class="glass-card modal-content">
+      <button id="modal-close" class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="hero-card-header" style="border-bottom: 1px solid var(--border-color); padding-bottom: 0.8rem; margin-bottom: 1.5rem; width: 100%;">
+        <div class="dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="tech-indicator">Secure Link</div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Direct Transmission</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.8rem;">Establish contact directly via email:</p>
+        <div class="email-display-container">
+          <span id="email-text">sreedevdev430@gmail.com</span>
+          <button id="copy-email-btn" title="Copy to Clipboard"><i class="fa-solid fa-copy"></i></button>
+        </div>
+        <span id="copy-status-text"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
